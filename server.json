@@ -1,0 +1,48 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BeatAPI/midjourney-mcp",
+  "title": "Midjourney V9 & V8.2 API MCP — BeatAPI",
+  "description": "Generate, vary, upscale, blend, edit, and describe Midjourney V9 & V8.2 images via BeatAPI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://beatapi.io/midjourney-api",
+  "icons": [
+    {
+      "src": "https://beatapi.io/logo-light.png",
+      "mimeType": "image/png",
+      "theme": "light"
+    },
+    {
+      "src": "https://beatapi.io/logo-dark.png",
+      "mimeType": "image/png",
+      "theme": "dark"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/BeatAPI/midjourney-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@beatapi/midjourney-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BEATAPI_API_KEY",
+          "description": "Required for live Midjourney generation calls (https://beatapi.io/dashboard/apikeys). Offline pricing & prompt tools work without a key.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "BEATAPI_MODEL",
+          "description": "Optional default model override: mj-v9 (default) or mj-v8.2.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

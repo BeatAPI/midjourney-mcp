@@ -1,0 +1,50 @@
+{
+  "name": "@beatapi/midjourney-mcp",
+  "version": "1.0.0",
+  "description": "Official BeatAPI MCP server for Midjourney V9 & V8.2 API: generate, vary, upscale, blend, retexture, edit, describe, validate prompt flags, and estimate USD cost.",
+  "license": "MIT",
+  "author": "BeatAPI",
+  "type": "module",
+  "mcpName": "io.github.BeatAPI/midjourney-mcp",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "midjourney-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "server.json",
+    "mcp.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "~5.8.3"
+  },
+  "keywords": [
+    "midjourney",
+    "midjourney-api",
+    "midjourney-mcp",
+    "midjourney-v9",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-image-generation",
+    "beatapi"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/midjourney-mcp.git"
+  },
+  "homepage": "https://beatapi.io/midjourney-api"
+}

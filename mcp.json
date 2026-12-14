@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "midjourney": {
+      "command": "npx",
+      "args": ["-y", "@beatapi/midjourney-mcp"],
+      "env": {
+        "BEATAPI_API_KEY": "sk-your-beatapi-key"
+      }
+    }
+  }
+}
