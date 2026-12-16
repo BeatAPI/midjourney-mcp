@@ -4,16 +4,18 @@
   </a>
 </p>
 
-# Midjourney API MCP Server (V9 & V8.2) — by BeatAPI
+# Midjourney V9 & V8.2 API MCP Server — by BeatAPI
 
 [![npm version](https://img.shields.io/npm/v/@beatapi/midjourney-mcp?style=flat-square&color=1258ff)](https://www.npmjs.com/package/@beatapi/midjourney-mcp)
 [![CI](https://github.com/BeatAPI/midjourney-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BeatAPI/midjourney-mcp/actions/workflows/ci.yml)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.BeatAPI%2Fmidjourney--mcp-22c55e?style=flat-square)](https://registry.modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-**[Midjourney API Docs](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [ComfyUI Nodes](https://github.com/BeatAPI/midjourney-comfyui) · [Prompt Gallery](https://github.com/BeatAPI/awesome-midjourney-v9-prompts)**
+**[Midjourney API Docs](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [V9 Prompt Gallery (Web)](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [ComfyUI Nodes](https://github.com/BeatAPI/midjourney-comfyui)**
 
-Official BeatAPI Model Context Protocol (MCP) server (`io.github.BeatAPI/midjourney-mcp`) for calling **Midjourney V9 (`mj-v9`)** and **Midjourney V8.2 (`mj-v8.2`)** directly from Claude Desktop, Claude Code, Cursor, Codex, Windsurf, and OpenCode — no Discord bots or cookies required.
+Official **Midjourney V9 API** & **Midjourney V8.2 API** Model Context Protocol (MCP) server (`io.github.BeatAPI/midjourney-mcp`) by BeatAPI for calling **`mj-v9`** and **`mj-v8.2`** directly from Claude Desktop, Claude Code, Cursor, Codex, Windsurf, and OpenCode — no Discord bots or cookies required.
+
+- **107 Verified Midjourney V9 Prompts & Outputs:** Explore the interactive gallery at [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) or browse the open catalog at [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts).
 
 ## Quick Start (`npx`)
 
@@ -49,4 +51,4 @@ Or connect to [BeatAPI Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_
 - **Midjourney V8.2 (`mj-v8.2`)**: Relax Standard & ~2K HD **$0.055/call** · Fast Standard **$0.08/call** · Fast ~2K HD **$0.11/call** · Upscale **$0.02/call** · Describe **$0.02/call**
 - Failed or moderated jobs are **100% automatically refunded**.
 
-[Get API Key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Pricing Guide](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Documentation](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp)
+[Model Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [Get API Key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Pricing Guide](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Documentation](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp)
