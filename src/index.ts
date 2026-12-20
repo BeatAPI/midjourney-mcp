@@ -65,7 +65,7 @@ export function estimateCost(input: {
     if (q === '4k' && action !== 'generate') {
       throw new Error('mj-v9 quality=4k is only valid on action=generate.');
     }
-    const unit = q === '4k' ? 0.1 : 0.06;
+    const unit = q === '4k' ? 0.1 : 0.085;
     return {
       model,
       action,
@@ -114,7 +114,7 @@ async function gwRequest(method: 'GET' | 'POST', path: string, body?: Record<str
   }
   const headers: Record<string, string> = {
     Authorization: `Bearer ${apiKey}`,
-    'User-Agent': 'beatapi-midjourney-mcp/1.0.0',
+    'User-Agent': 'beatapi-midjourney-mcp/1.0.1',
   };
   if (body !== undefined) {
     headers['Content-Type'] = 'application/json';
@@ -158,11 +158,11 @@ function errJson(message: string) {
   return { isError: true, content: [{ type: 'text' as const, text: JSON.stringify({ error: message }) }] };
 }
 
-const server = new McpServer({ name: 'midjourney-mcp', version: '1.0.0' });
+const server = new McpServer({ name: 'midjourney-mcp', version: '1.0.1' });
 
 server.tool(
   'midjourney_generate',
-  'Generate images with Midjourney V9 (mj-v9: standard/hd $0.06, 4k $0.10) or Midjourney V8.2 (mj-v8.2: relax $0.055, fast $0.08, fast hd $0.11, draft 24x512px) on BeatAPI.',
+  'Generate images with Midjourney V9 (mj-v9: standard/hd $0.085 for 4 images, 4k $0.10 for 1x~6K image) or Midjourney V8.2 (mj-v8.2: relax $0.055, fast $0.08, fast hd $0.11, draft 24x512px) on BeatAPI.',
   {
     prompt: z.string().min(1).max(2048).describe('Prompt text with optional accepted flags (--ar, --s, --sref, --raw, --seed, --tile, --weird). Do NOT include --v, --fast, --hd, or --draft.'),
     model: z.enum(['mj-v9', 'mj-v8.2']).optional().describe('Target model: mj-v9 (default) or mj-v8.2.'),

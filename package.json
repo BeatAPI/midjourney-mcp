@@ -1,6 +1,6 @@
 {
   "name": "@beatapi/midjourney-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official BeatAPI MCP server for Midjourney V9 & V8.2 API: generate, vary, upscale, blend, retexture, edit, describe, validate prompt flags, and estimate USD cost.",
   "license": "MIT",
   "author": "BeatAPI",

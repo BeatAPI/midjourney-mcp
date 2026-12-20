@@ -22,6 +22,13 @@ test('stdio MCP server lists 5 tools and runs offline pricing & prompt validatio
     assert.ok(!priceRes.isError);
     assert.equal(JSON.parse(priceRes.content[0].text).total_usd, 0.5);
 
+    const hdRes = await client.callTool({
+      name: 'midjourney_estimate_cost',
+      arguments: { model: 'mj-v9', action: 'generate', quality: 'hd', calls: 10 },
+    });
+    assert.ok(!hdRes.isError);
+    assert.equal(JSON.parse(hdRes.content[0].text).total_usd, 0.85);
+
     const checkRes = await client.callTool({
       name: 'midjourney_validate_prompt',
       arguments: { prompt: 'Studio ceramic vase --ar 4:5 --v 7 --fast' },

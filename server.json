@@ -3,7 +3,7 @@
   "name": "io.github.BeatAPI/midjourney-mcp",
   "title": "Midjourney V9 & V8.2 API MCP — BeatAPI",
   "description": "Generate, vary, upscale, blend, edit, and describe Midjourney V9 & V8.2 images via BeatAPI.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://beatapi.io/midjourney-api",
   "icons": [
     {
@@ -25,7 +25,7 @@
     {
       "registryType": "npm",
       "identifier": "@beatapi/midjourney-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       },
