@@ -4,6 +4,11 @@
   </a>
 </p>
 
+[**Try Midjourney V9**](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Prompt gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [API docs](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp)
+
+[YouTube · V9 演示](https://www.youtube.com/watch?v=4RQqiC8I4Ng) · [Spotify · EP11](https://open.spotify.com/episode/2V1xLy5Jz8kV6KP7djeA9J)\
+[日本語](https://www.youtube.com/watch?v=pgZFgEG4P0w) · [한국어](https://www.youtube.com/watch?v=CP7FsIsz2vA) · [Русский](https://www.youtube.com/watch?v=k_BJpT3mQMA)
+
 # Midjourney V9 & V8.2 API MCP Server — by BeatAPI
 
 [![npm version](https://img.shields.io/npm/v/@beatapi/midjourney-mcp?style=flat-square&color=1258ff)](https://www.npmjs.com/package/@beatapi/midjourney-mcp)
@@ -12,9 +17,7 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/BeatAPI/midjourney-mcp/badge)](https://glama.ai/mcp/servers/BeatAPI/midjourney-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-**[Midjourney API Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [V9 Prompt Gallery (Web)](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Official API Docs (`mj-v9`)](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [ComfyUI Nodes](https://github.com/BeatAPI/midjourney-comfyui)**
-
-[YouTube · V9 演示](https://youtu.be/4RQqiC8I4Ng) · [Spotify · EP11](https://open.spotify.com/episode/2V1xLy5Jz8kV6KP7djeA9J)
+**[Midjourney API Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [ComfyUI Nodes](https://github.com/BeatAPI/midjourney-comfyui)**
 
 Official **Midjourney V9 API** & **Midjourney V8.2 API** Model Context Protocol (MCP) server (`io.github.BeatAPI/midjourney-mcp`) by BeatAPI for calling **`mj-v9`** and **`mj-v8.2`** directly from Claude Desktop, Claude Code, Cursor, Codex, Windsurf, and OpenCode — no Discord bots or cookies required.
 
