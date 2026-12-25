@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp">
+  <a href="https://beatapi.io/midjourney-api?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp">
     <img src="https://cdn.beatapi.io/blog/midjourney-api-pricing/cover-1200x630.webp" alt="Midjourney API MCP Server by BeatAPI" width="100%" />
   </a>
 </p>
 
-[**Try Midjourney V9**](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Prompt gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [API docs](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp)
+[**Try Midjourney V9**](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) · [Prompt gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) · [API docs](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp)
 
 [YouTube · V9 演示](https://www.youtube.com/watch?v=4RQqiC8I4Ng) · [Spotify · EP11](https://open.spotify.com/episode/2V1xLy5Jz8kV6KP7djeA9J)\
 [日本語](https://www.youtube.com/watch?v=pgZFgEG4P0w) · [한국어](https://www.youtube.com/watch?v=CP7FsIsz2vA) · [Русский](https://www.youtube.com/watch?v=k_BJpT3mQMA)
@@ -17,11 +17,11 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/BeatAPI/midjourney-mcp/badge)](https://glama.ai/mcp/servers/BeatAPI/midjourney-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-**[Midjourney API Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [ComfyUI Nodes](https://github.com/BeatAPI/midjourney-comfyui)**
+**[Midjourney API Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [ComfyUI Nodes](https://github.com/BeatAPI/midjourney-comfyui)**
 
 Official **Midjourney V9 API** & **Midjourney V8.2 API** Model Context Protocol (MCP) server (`io.github.BeatAPI/midjourney-mcp`) by BeatAPI for calling **`mj-v9`** and **`mj-v8.2`** directly from Claude Desktop, Claude Code, Cursor, Codex, Windsurf, and OpenCode — no Discord bots or cookies required.
 
-- **107 Verified Midjourney V9 Prompts & Outputs:** Explore the interactive gallery at [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) or browse the open catalog at [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts).
+- **107 Verified Midjourney V9 Prompts & Outputs:** Explore the interactive gallery at [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) or browse the open catalog at [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts).
 
 V9 generation on BeatAPI costs **$0.085 per call for four Standard or HD images** or **$0.10 for one 4K image**. For thinking mode, append `--thinking` to `prompt` at Standard or HD only. Omit it for 4K.
 
@@ -41,7 +41,7 @@ V9 generation on BeatAPI costs **$0.085 per call for four Standard or HD images*
 }
 ```
 
-Or connect to [BeatAPI Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) at `https://beatapi.io/mcp` with `Authorization: Bearer <BEATAPI_API_KEY>`.
+Or connect to [BeatAPI Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) at `https://beatapi.io/mcp` with `Authorization: Bearer <BEATAPI_API_KEY>`.
 
 ## Included MCP Tools
 
@@ -59,4 +59,4 @@ Or connect to [BeatAPI Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_
 - **Midjourney V8.2 (`mj-v8.2`)**: Relax Standard & ~2K HD **$0.055/call** · Fast Standard **$0.08/call** · Fast ~2K HD **$0.11/call** · Upscale **$0.02/call** · Describe **$0.02/call**
 - Failed or moderated jobs are **100% automatically refunded**; results are retained for **7 days**.
 
-[Model Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Official API Reference](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [Get API Key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp) · [Pricing Guide](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=midjourney-mcp)
+[Model Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) · [V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) · [Official API Reference](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [Get API Key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) · [Pricing Guide](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp)
