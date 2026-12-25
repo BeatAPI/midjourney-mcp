@@ -16,6 +16,8 @@
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.BeatAPI%2Fmidjourney--mcp-22c55e?style=flat-square)](https://registry.modelcontextprotocol.io)
 [![Glama MCP Server](https://glama.ai/mcp/servers/BeatAPI/midjourney-mcp/badge)](https://glama.ai/mcp/servers/BeatAPI/midjourney-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-beatapi-midjourney-mcp-1c518667/badge.svg)](https://www.tensorblock.co/mcp/servers/github-beatapi-midjourney-mcp-1c518667)
+
 
 **[Midjourney API Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=referral&utm_campaign=midjourney-mcp) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [ComfyUI Nodes](https://github.com/BeatAPI/midjourney-comfyui)**
 
